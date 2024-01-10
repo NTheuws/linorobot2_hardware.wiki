@@ -1,0 +1,1 @@
+All information required, including a tutorial, is available on the [Software wiki](https://github.com/NTheuws/linorobot2_software/wiki).
